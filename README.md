@@ -8,7 +8,7 @@
 
 ## COPYRIGHT AND AUTHORS:
 
-AGPL-3.0-or-later (see src/COPYING). This repo belongs to the group
+AGPL-3.0-or-later (see COPYING / LICENSE). This repo belongs to the group
 `anonymous`. We refer to anonymous contributors as "anonymous" as well.
 
 ## 致谢：

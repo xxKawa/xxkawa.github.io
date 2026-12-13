@@ -119,7 +119,7 @@ export function load_BackupDB(){
 }
 
 export function load_RestoreDB(){
-    Loadpayloadlocal("./payloads/Bins/Tools/exitidu.bin");
+    Loadpayloadlocal("./payloads/Bins/Tools/restoredb.bin");
 }
 
 export function load_DisableASLR(){
@@ -131,7 +131,7 @@ export function load_DisableUpdates(){
 }
 
 export function load_EnableUpdates(){
-    Loadpayloadlocal("./payloads/Bins/Tools/enbaleupdates.bin");
+    Loadpayloadlocal("./payloads/Bins/Tools/enableupdates.bin");
 }
 
 export function load_ExitIDU(){
