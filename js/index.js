@@ -139,8 +139,11 @@ function checksettings() {
     });
 
     document.getElementById('console').style.borderColor = '#00F0FF';
-    document.getElementById('header-title').style.borderColor = '#00F0FF';
-    document.getElementById('header-title').style.textShadow = '0px 0px 15px #00F0FF';
+    const headerTitle = document.getElementById('header-title');
+    if (headerTitle) {
+      headerTitle.style.borderColor = '#00F0FF';
+      headerTitle.style.textShadow = '0px 0px 15px #00F0FF';
+    }
     
     const containers = document.querySelectorAll('.button-container');
     containers.forEach(container => {
@@ -177,9 +180,13 @@ function checksettings() {
     });
 
     document.getElementById('console').style.borderColor = '#CFDEF3';
-    document.getElementById('header-title').style.borderColor = '#CFDEF3';
-    document.getElementById('header-title').style.textShadow = '0px 0px 15px #CFDEF3';
-    document.getElementById('button-container').style.borderColor = '#CFDEF3';
+    const headerTitle = document.getElementById('header-title');
+    if (headerTitle) {
+      headerTitle.style.borderColor = '#CFDEF3';
+      headerTitle.style.textShadow = '0px 0px 15px #CFDEF3';
+    }
+    const btnContainer = document.getElementById('button-container');
+    if (btnContainer) btnContainer.style.borderColor = '#CFDEF3';
 
     const containers = document.querySelectorAll('.button-container');
     containers.forEach(container => {
@@ -201,7 +208,7 @@ function showpayloads() {
   localStorage.setItem('visibleDiv', 'jailbreak-page');
 
   };
-  CheckFW();
+  if (typeof CheckFW === 'function') CheckFW();
 }
 
 function showtoolspayloads() {
